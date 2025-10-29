@@ -1,0 +1,710 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Porfolio</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	justify-content: space-between;
+}
+
+.column {
+	padding: 0 1em;
+}
+
+.column:first-child {
+	padding-left: 0;
+}
+
+.column:last-child {
+	padding-right: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(134, 131, 126, 1);
+	fill: rgba(134, 131, 126, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(134, 131, 126, 1);
+	fill: rgba(134, 131, 126, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="29bbd869-e760-8048-a126-f61f65e28954" class="page sans"><header><img class="page-cover-image" src="Porfolio%2029bbd869e7608048a126f61f65e28954/Laura_Guien.png" style="object-position:center 50%"/><h1 class="page-title">Porfolio</h1><p class="page-description"></p></header><div class="page-body"><p id="29bbd869-e760-8008-acb4-c816ffe18ce3" class=""><strong>Journaliste indépendante</strong>, j’explore les transformations de la culture et de la société à travers des récits ancrés dans l’innovation.</p><p id="29bbd869-e760-80be-9329-e0945c9ff151" class="">Mes reportages et chroniques ont été publiés dans <em>Slate</em>, <em>Usbek &amp; Rica</em>, <em><a href="http://www.ladn.eu">L’ADN</a></em>, <em>La Revue du Crieur</em>, <em>FUTU&amp;R</em> et <em><a href="https://www.gibraltar-revue.com/">Gibraltar</a></em>.</p><p id="29bbd869-e760-8054-8a66-df7c81da5acb" class="">J’ai également collaboré avec des organisations internationales (FAO, OIF) pour concevoir et produire des formats multimédias (vidéos, podcasts et contenus social media). </p><hr id="29bbd869-e760-8185-be5b-db4dccc7a90c"/><h2 id="29bbd869-e760-8133-8595-fcbc371f29e6" class="">📰 Articles Web récents</h2><ul id="29bbd869-e760-81b9-a5c7-eabd7ef8fe5d" class="bulleted-list"><li style="list-style-type:disc"><em><a href="https://www.ladn.eu/nouveaux-usages/powder-mountain-le-club-de-ski-pour-les-ultra-riches-de-lex-pdg-de-netflix/">Powder Mountain : ici, l’ex-PDG de Netflix vend la poudreuse en accès premium </a></em><em>/ Octobre 2025 </em>| L’ADN</li></ul><ul id="29bbd869-e760-8104-b52c-d8463a19727b" class="bulleted-list"><li style="list-style-type:disc"><em><a href="https://usbeketrica.com/fr/article/l-ia-permettra-t-elle-aux-generations-futures-de-mieux-nous-connaitre">L’IA permettra-t-elle aux générations futures de mieux nous connaître ?</a></em><a href="https://usbeketrica.com/fr/article/l-ia-permettra-t-elle-aux-generations-futures-de-mieux-nous-connaitre">  </a>/ Mars 2025 | <em>Usbek &amp; Rica</em></li></ul><ul id="29bbd869-e760-81e0-bb00-ef92c73c0222" class="bulleted-list"><li style="list-style-type:disc"><em><a href="https://www.ladn.eu/nouveaux-usages/bienvenue-aux-goudes-le-paradis-marseillais-qui-craque-sous-la-hype/?utm_source=newsletter_ladn&amp;utm_medium=email&amp;utm_campaign=news_ladn_tendance&amp;utm_content=20250415">Hyper-tourisme et cartepostalisation du littoral : bienvenue aux Goudes</a></em><em> / Avril 2025 </em>| L’ADN<p id="29bbd869-e760-81a7-a793-faaad54a160a" class="">
+</p></li></ul><hr id="29bbd869-e760-81bf-bbe4-d042f3b12c1e"/><h2 id="29bbd869-e760-80e6-8385-dabda25296eb" class="">🎨 Culture &amp; Société</h2><hr id="29bbd869-e760-8047-9e7e-fa8b67f96e46"/><h3 id="29bbd869-e760-8095-a346-d2d4a8bb829a" class="">Snow is the New Braque — <em>L’ADN</em> (25 octobre 2024)</h3><blockquote id="29bbd869-e760-80b6-947b-e456c891d293" class="">Enquête sur la montée du <strong>prop art</strong> (objets de cinéma/séries devenus pièces de collection). <figure id="29bbd869-e760-8025-be04-f1fd64502eb2"><a href="https://www.ladn.eu/mondes-creatifs/snow-is-the-new-braque/" class="bookmark source"><div class="bookmark-info"><div class="bookmark-text"><div class="bookmark-title">Marché du Prop Art : Jon Snow is the new Braque</div><div class="bookmark-description">Prêts pour un futur où l’épée de Jon Snow pourrait valoir plus cher qu’un Van Gogh ?</div></div><div class="bookmark-href"><img src="https://www.ladn.eu/wp-content/themes/ladn/assets/gfx/favicons/favicon-64.png" class="icon bookmark-icon"/>https://www.ladn.eu/mondes-creatifs/snow-is-the-new-braque/</div></div><img src="https://www.ladn.eu/wp-content/uploads/2024/10/25-10-Jon-Snow-1200x630.jpg?v=202510" class="bookmark-image"/></a></figure></blockquote><h3 id="29bbd869-e760-801d-b06d-d231eaf59f35" class="">Demain les historiens seront-ils conteurs? — <em>FUTU&amp;R n°46</em></h3><blockquote id="29bbd869-e760-80e4-aae5-ca07337b29d2" class="">Exploration des nouvelles formes d’écriture et de narration à l’ère des IA.<figure id="29bbd869-e760-8041-9bf0-cec263a550ff"><a href="https://www.fnac.com/a21146993/Usbek-et-Rica-FUTUR-n-46-L-ecriture-va-disparaitre-et-alors" class="bookmark source"><div class="bookmark-info"><div class="bookmark-text"><div class="bookmark-title">FUTUR n°46 : L&#x27;écriture va disparaître, et alors ?</div><div class="bookmark-description">Et si, après cinq siècles de domination de l’écrit, notre civilisation redevenait orale ? De l’école aux réseaux sociaux, en passant par l’entreprise ou les isoloirs, FUTUR explore la manière dont la disparition programmée de l’écriture et le retour en force de la voix pourraient bouleverser la vie des générations futures.</div></div><div class="bookmark-href"><img src="https://www.fnac.com/Assets/dist/nav/_61dae59520fe055d.ico" class="icon bookmark-icon"/>https://www.fnac.com/a21146993/Usbek-et-Rica-FUTUR-n-46-L-ecriture-va-disparaitre-et-alors</div></div><img src="https://static.fnac-static.com/multimedia/PE/Images/FR/NR/28/1c/1b/18553896/1510-1.jpg" class="bookmark-image"/></a></figure></blockquote><h3 id="29bbd869-e760-805d-b216-fd8bb2e04716" class="">Marseille-Provence 2013 — Capitale européenne de la culture (<em>Slate.fr</em>)</h3><blockquote id="29bbd869-e760-802d-955a-ddbf299ad632" class="">Série de reportages et chroniques sur la mutation urbaine et culturelle de Marseille<p id="29bbd869-e760-8074-aeec-f314917e2336" class=""><strong>Van Gogh, premier artiste Instagram? </strong></p><figure id="29bbd869-e760-8090-9046-ee744d5e72be"><a href="https://www.slate.fr/story/75922/comment-van-gogh-invente-instagram" class="bookmark source"><div class="bookmark-info"><div class="bookmark-text"><div class="bookmark-title">Van Gogh, premier artiste Instagram</div><div class="bookmark-description">Le rêve d&#x27;un «grand atelier» que poursuivait Van Gogh était un moyen de faire circuler les idées, les peintres et les images dans une logique de…</div></div><div class="bookmark-href"><img src="https://www.slate.fr/apple-touch-icon-180x180.png" class="icon bookmark-icon"/>https://www.slate.fr/story/75922/comment-van-gogh-invente-instagram</div></div><img src="https://www.slate.fr/uploads/store/drupal_slate/tournesol3.jpg" class="bookmark-image"/></a></figure><p id="29bbd869-e760-8003-a952-d42288fc9b61" class=""><strong>Marseille a-t-elle été une bonne capitale européenne de la culture? </strong></p><figure id="29bbd869-e760-8078-a57d-dada226fab25"><a href="https://www.slate.fr/story/82671/marseille-capitale-europeenne-culture-bilan" class="bookmark source"><div class="bookmark-info"><div class="bookmark-text"><div class="bookmark-title">Bilan: Marseille a-t-elle été une bonne capitale européenne de la culture?</div><div class="bookmark-description">Pour dresser un bilan de ce qu&#x27;a apporté le label européen à la ville, il faut comprendre qu’être capitale européenne de la culture n&#x27;est pas…</div></div><div class="bookmark-href"><img src="https://www.slate.fr/apple-touch-icon-180x180.png" class="icon bookmark-icon"/>https://www.slate.fr/story/82671/marseille-capitale-europeenne-culture-bilan</div></div><img src="https://www.slate.fr/uploads/store/drupal_slate/mucem.jpg" class="bookmark-image"/></a></figure><p id="29bbd869-e760-80ae-b669-ef995a0ad7e6" class="">
+</p></blockquote><hr id="29bbd869-e760-81b5-b266-f32bf99dd389"/><h2 id="29bbd869-e760-81f9-b712-d2d444d15bf8" class="">🎥 Interviews &amp; Vidéos</h2><p id="29bbd869-e760-80c2-84f4-e2fbd27d06fc" class="">Responsable de communication pour la FAO (Organisation des Nations unies pour l’alimentation et l’agriculture) auprès de <a href="https://www.fao.org/in-action/saga/fr">SAGA 2</a>, projet de sécurité alimentaire soutenant les transitions agroécologiques en Côte d’Ivoire Haïti et au Sénégal.Direction éditoriale et coordination des contenus multimédias (vidéos, podcasts et formats social media). </p><h3 id="29bbd869-e760-806b-a9c6-d3ce95e6b7e6" class="">Vidéo SAGA 2 — (FAO Climate)</h3><blockquote id="29bbd869-e760-80de-a15f-d5514c763d74" class="">Vidéo de présentation du projet SAGA 2. <figure id="29bbd869-e760-8005-93c0-c22144e0861e"><div class="source"><a href="https://x.com/FAOclimate/status/1770574775015928037">https://x.com/FAOclimate/status/1770574775015928037</a></div></figure><figure id="29bbd869-e760-809f-9d40-f628ccad7202"><div class="source"><a href="https://www.youtube.com/watch?v=O0-c5bciL3E">https://www.youtube.com/watch?v=O0-c5bciL3E</a></div></figure></blockquote><hr id="29bbd869-e760-81ae-8935-d244a220ffb1"/><h3 id="29bbd869-e760-80fc-886e-d1d39cb1eb9d" class=""> Interview — Martial Bernoux, COP28 (FAO Climate)</h3><blockquote id="29bbd869-e760-80f6-bda2-dbe4afcfebd3" class="">Entretien vidéo autour du financement climatique et des politiques d’agroécologie.<figure id="29bbd869-e760-8011-85d5-e8b2ca947f1c"><div class="source"><a href="https://x.com/FAOclimate/status/1732656186602770499">https://x.com/FAOclimate/status/1732656186602770499</a></div></figure></blockquote><h2 id="29bbd869-e760-80a6-a745-f9a446c13fbd" class="">📲 Formats social media</h2><h3 id="29bbd869-e760-80c7-9857-f11be4ac0680" class="">Projet SAGA (FAO Climate)</h3><blockquote id="29bbd869-e760-80e8-91bd-e4edfb1f72b0" class="">Format sur X/Twitter illustrant les résultats du projet SAGA.<figure id="29bbd869-e760-80c8-8532-d4a5f223544b"><div class="source"><a href="https://x.com/FAOclimate/status/1770485435921232006">https://x.com/FAOclimate/status/1770485435921232006</a></div></figure><figure id="29bbd869-e760-8099-9e76-f61c5c0b8fa9"><div class="source"><a href="https://x.com/FAOclimate/status/1770735324198490234">https://x.com/FAOclimate/status/1770735324198490234</a></div></figure></blockquote><h2 id="29bbd869-e760-803c-a7b7-d3747e3dc687" class="">🎧 Podcasts</h2><h3 id="29bbd869-e760-801b-a6a4-f8e44476a3c3" class="">Voix Durables — IFDD / Organisation internationale de la Francophonie</h3><p id="29bbd869-e760-80bb-8693-e0a3b1c3fef0" class="">Consultante de communication pour le projet <a href="https://www.objectif2030.org/">Objectif 2030 </a>porté par l’Institut de la Francophonie et du développement durable </p><p id="29bbd869-e760-80b9-8f3a-fe21fd8f13d9" class="">Production du podcast <em>Voix Durables</em>, série de <strong>17 épisodes</strong> sur les initiatives durables francophones.</p><figure id="29bbd869-e760-807d-b452-f7bce5e8ed32"><div class="source"><a href="https://www.youtube.com/watch?v=MlCTBXyzbu8&amp;list=PL4raq1MsQ38_6HwmIw8J-ArM65DQTwx7S&amp;index=2">https://www.youtube.com/watch?v=MlCTBXyzbu8&amp;list=PL4raq1MsQ38_6HwmIw8J-ArM65DQTwx7S&amp;index=2</a></div></figure><h3 id="29bbd869-e760-80ea-8876-e69e7468613d" class="">FAO Talks — Gender &amp; Climate — FAOnews × FAO Climate</h3><blockquote id="29bbd869-e760-8015-b250-e75515eae1a0" class="">Co-conception éditoriale et participation au podcast sur les enjeux genre &amp; climat.</blockquote><figure id="29bbd869-e760-802c-b585-dc5c791afbb1"><div class="source"><a href="https://soundcloud.com/unfao/fao-talks-phillips-gender-climate">https://soundcloud.com/unfao/fao-talks-phillips-gender-climate</a></div></figure><h3 id="29bbd869-e760-8053-9e33-df4fa48cee81" class="">Franquisme, chroniques d’une impunité — Le Média.fr</h3><blockquote id="29bbd869-e760-80b2-a091-e0fa545a1b91" class="">Enquête audio en 4 épisodes sur les mémoires du franquisme et l’impunité des crimes de la dictature.<figure id="29bbd869-e760-8067-8a9e-da68280fed8d"><a href="https://www.lemediatv.fr/dossiers/franquisme-chroniques-dune-impunite-gjYzIDZ2Qk-amSapeeBCzQ" class="bookmark source"><div class="bookmark-info"><div class="bookmark-text"><div class="bookmark-title">Franquisme, chroniques d&#x27;une impunité | Le Média</div><div class="bookmark-description">La dictature franquiste mourra-t-elle avec ses derniers dignitaires ? Protégés par la loi d&#x27;amnistie de 1977, les derniers bourreaux franquistes passent l&#x27;arme à gauche, les uns après les autres, sans jamais avoir dû répondre de leurs crimes. Dans un…</div></div><div class="bookmark-href"><img src="https://www.lemediatv.fr/favicon.ico" class="icon bookmark-icon"/>https://www.lemediatv.fr/dossiers/franquisme-chroniques-dune-impunite-gjYzIDZ2Qk-amSapeeBCzQ</div></div><img src="https://static.lemediatv.fr/topics/2020/thumb_hero-franquisme-chroniques-dune-impunite-gjYzIDZ2Qk-amSapeeBCzQ.jpg" class="bookmark-image"/></a></figure></blockquote><h2 id="29bbd869-e760-8178-97cc-d86b3eadaad9" class="">🧭 Archives Web</h2><p id="29bbd869-e760-81ca-ac4a-dab04b165068" class="">
+</p><ul id="29bbd869-e760-81f8-8dbf-e007e160a284" class="bulleted-list"><li style="list-style-type:disc"> <a href="https://www.slate.fr/source/62607/laura-guien">Mes articles sur </a><em><a href="https://www.slate.fr/source/62607/laura-guien">Slate</a></em><a href="https://www.slate.fr/source/62607/laura-guien"> (2011–2017)</a></li></ul><ul id="29bbd869-e760-80a8-b68e-f7166fe41538" class="bulleted-list"><li style="list-style-type:disc"><a href="https://www.politis.fr/auteurs/laura-guien-1709/">Mes articles sur </a><em><a href="https://www.politis.fr/auteurs/laura-guien-1709/">Politis</a></em><a href="https://www.politis.fr/auteurs/laura-guien-1709/"> (2011–2018)</a></li></ul><ul id="29bbd869-e760-81a9-b775-ee68aa17918a" class="bulleted-list"><li style="list-style-type:disc"><a href="https://www.mediapart.fr/search?search_word=%22laura+guien%22">Mes articles sur </a><em><a href="https://www.mediapart.fr/search?search_word=%22laura+guien%22">Mediapart</a></em><a href="https://www.mediapart.fr/search?search_word=%22laura+guien%22"> (2018–2020)</a></li></ul><ul id="29bbd869-e760-807f-b24a-fd8a07be7dac" class="bulleted-list"><li style="list-style-type:disc"><a href="https://usbeketrica.com/fr/search/content?q=Laura+guien&amp;sortBy=score">Mes articles sur Usbek et Rica (Depuis 2022)</a></li></ul><h2 id="29bbd869-e760-8101-895d-e96b79ebb3c2" class="">✉️ Contact</h2><p id="29bbd869-e760-8131-a91d-e098bf548b1e" class=""><strong>Email :</strong> <a href="mailto:laura.guien@proton.me">laura.guien@proton.me</a></p><p id="29bbd869-e760-81de-b59c-cd5b4362dd81" class=""><strong>Téléphone :</strong> +33 (0)6 29 31 08 75</p><p id="29bbd869-e760-812f-a0fd-de5d85383298" class="">- <a href="https://www.linkedin.com/in/laura-guien/">LinkedIn</a></p><p id="29bbd869-e760-8168-8924-d1c57f8a36d2" class="">- <a href="https://x.com/LauraGuien">X / Twitter</a></p><p id="29bbd869-e760-800b-9cfc-ff788f0fc9ef" class="">
+</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
